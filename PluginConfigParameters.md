@@ -115,3 +115,43 @@ The Flag allows to disable deleting of SDK unpacked folder if there is an error 
 ```
 <keepUnarchFolderIfError>true</keepUnarchFolderIfError>
 ``` 
+## Extra parameters for BUILD mojo
+### target
+The Path to the folder where should be placed the build result file. By default it is `${project.build.directory}`
+```
+<target>${project.build.directory}</target>
+``` 
+### name
+It is required parameter which should contain name of the result file.
+```
+<name>application.exe</name>
+```
+## Extra parameters for GET mojo
+### autofixGitCache
+Sometime during get operation it is possible to see error for some cached info for Git repository. The Flag allows to try to fix the state automatically with `git rm -r --cached .` for problematic package and restart the task.
+```
+<autofixGitCache>true</autofixGitCache>
+```
+## Extra parameters for TEST mojo
+### testFlags
+List of test binary flags to be provided to go lang tool.
+```
+<testFlags>
+   <flag>-x</flag>
+   <flag>-v</flag>
+</testFlags>
+```
+## Extra parameters for TOOL mojo
+### command
+It contains command name.
+```
+<command>yacc</command>
+```
+### args
+It contains arguments for the command.
+```
+<args>
+  <arg>-l</arg>
+  <arg>-v</arg>
+</args>
+```
