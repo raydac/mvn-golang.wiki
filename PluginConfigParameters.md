@@ -93,9 +93,14 @@ Allows to define another main Go tool instead of `bin/go`
 <useGoTool>golang.sh</useGoTool>
 ```
 ### sdkArchiveName
-Allows to define directly the name of SDK to be downloaded.
+Allows to define directly the name of SDK to be downloaded. If it is defined then SDK list will not be used for search of archive name.
 ```
 <sdkArchiveName>go1.6.windows-amd64.msi</sdkArchiveName>
+```
+### sdkDownloadUrl
+Allows to define directly URL to download SDK archive.
+```
+<sdkDownloadUrl>https://storage.googleapis.com/golang/go1.6.linux-amd64.tar.gz</sdkDownloadUrl>
 ```
 ### useEnvVars
 If the flag is true then plugin will be checking environment variables $GOROOT, $GOROOT_BOOTSTRAP, $GOOS, $GOARCH, $GOPATH and use their values if possible.
