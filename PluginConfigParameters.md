@@ -2,6 +2,11 @@
 
 ## Common parameters
 __The Parameters are shared by all mojos of the plugin!__   
+### sdkSite
+Allows to define site to load SDK archives, by default it has link 'https://storage.googleapis.com/golang/'. The List of SDKs must be in XML format and formatted as [ListBucketResult](http://docs.aws.amazon.com/AmazonS3/latest/API/SOAPListBucket.html)
+```
+<sdkSite>https://storage.googleapis.com/golang/</sdkSite>
+```
 ### hideBanner
 The Boolean flag allows to hide the ASC II banner in the log. By default the flag is false and the banner is shown.
 ```
