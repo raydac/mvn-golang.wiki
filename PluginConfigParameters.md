@@ -39,6 +39,30 @@ It allows to define value for $GOROOT_BOOTSTRAP variable.
 ```
 <goRootBootstrap>some/sdk/go2</goRootBootstrap>
 ```
+### execSubpath
+Sub-path to find the go tool inside SDK folder.
+```
+<execSubpath>bin</execSubpath>
+```
+### exec
+The Name of executable go tool application. It should not have extension, the name only!
+```
+<exec>go</exec>
+```
+### echoWarn
+List of messages to be printed into log as warnings.
+```
+<echoWarn>
+  <log>It is Warning!!</log>
+</echoWarn>
+```
+### echo
+List of messages to be printed into log as info.
+```
+<echo>
+  <log>It is info!!</log>
+</echo>
+```
 ### disableSdkDownload
 Flag to disable automatic download of needed SDK.
 ```
@@ -93,7 +117,7 @@ The Flags allows to keep downloaded SDK archive after unpacking.
 <keepSdkArchive>true</keepSdkArchive>
 ``` 
 ### useGoTool
-Allows to define another main Go tool instead of `bin/go`
+One more way to replace name of standard go tool application. 
 ```
 <useGoTool>golang.sh</useGoTool>
 ```
@@ -106,6 +130,11 @@ Allows to define directly the name of SDK to be downloaded. If it is defined the
 Allows to define directly URL to download SDK archive.
 ```
 <sdkDownloadUrl>https://storage.googleapis.com/golang/go1.6.linux-amd64.tar.gz</sdkDownloadUrl>
+```
+### findExecInGoPath
+Allows to make plugin use $GOPATH as root folder instead of $GOROOT to find sub-folder where go lang tool is presented
+```
+<findExecInGoPath>true</findExecInGoPath>
 ```
 ### useEnvVars
 If the flag is true then plugin will be checking environment variables $GOROOT, $GOROOT_BOOTSTRAP, $GOOS, $GOARCH, $GOPATH and use their values if possible.
