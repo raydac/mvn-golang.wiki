@@ -1,4 +1,4 @@
-___The Parameter listed below are defined for all mojos (tasks) of the plug-in.___   
+___The Parameters listed below are defined for all mojos (tasks) of the plug-in.___   
 
 # useMavenProxy
 Flag to use active proxy settings defined in `settings.xml` of maven. The Proxy will be used only to load SDK list and needed SDK. The Default value is `false`
