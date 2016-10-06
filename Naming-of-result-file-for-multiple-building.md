@@ -1,5 +1,5 @@
 For instance you want to make cross-compilation of your project and public each compiled binary file under its own unique name. In the case you can use below profile (I use it very often, for instance in [zx-to-wav project](https://github.com/raydac/zxtap-to-wav/blob/master/pom.xml)).
-```
+```xml
 <profile>
   <id>publish</id>
   <build>
