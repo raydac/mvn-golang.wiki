@@ -1,4 +1,6 @@
-If you want to build a multi-application GoLang project sharing some common code between module. ([Also you can take a look at the test example included into plugin project](https://github.com/raydac/mvn-golang/tree/master/mvn-golang-examples/mvn-golang-example-multimodule))
+If you want to build a multi-application GoLang project sharing some common code between module. ([Also you can take a look at the test example included into plugin project](https://github.com/raydac/mvn-golang/tree/master/mvn-golang-examples/mvn-golang-example-multimodule))   
+
+**If you have some problems to build multi-module project then check if you use multi-thread build, if it is enabled then try to build in single-thread mode. There is not direct dependencies recognized by maven in mvn-golang project and order of build in multi-thread mode can be wrong!** 
 
 Imagine that you want to build two GoLang applications sharing some common code and structure of your project is
 ```
