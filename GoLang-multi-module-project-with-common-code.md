@@ -1,4 +1,5 @@
-If you want to build a multi-application GoLang project shaing some common code between module.
+If you want to build a multi-application GoLang project sharing some common code between module. ([Also you can take a look at the test example included into plugin project](https://github.com/raydac/mvn-golang/tree/master/mvn-golang-examples/mvn-golang-example-multimodule))
+
 Imagine that you want to build two GoLang applications sharing some common code and structure of your project is
 ```
 |
