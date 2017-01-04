@@ -37,3 +37,4 @@ There is already developed third part utility  [go2xunit](https://github.com/teb
 </execution>
 ```
 after test we will get log files produced by golang and go2xunit will convert them into xunit format
+you can take a look at [example of such approach](https://github.com/raydac/mvn-golang/tree/master/mvn-golang-examples/mvn-golang-example-testing)
