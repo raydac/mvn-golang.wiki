@@ -4,7 +4,7 @@ There is already developed third part utility  [go2xunit](https://github.com/teb
   <id>default-get</id>
   <configuration>
     <packages>
-      <package>bitbucket.org/tebeka/go2xunit</package>
+      <package>github.com/tebeka/go2xunit</package>
     </packages>
   </configuration>
 </execution>                   
