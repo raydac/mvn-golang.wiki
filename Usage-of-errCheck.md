@@ -1,4 +1,4 @@
-It is possible to use [the errCheck Golang tool](http://blog.ralch.com/tutorial/golang-tools-inspection/) with the plugin. For such cases the plugin provides 'custom' mojo and some adapt example of errCheck will look like
+It is possible to use [the errCheck Golang tool](https://github.com/kisielk/errcheck) with the plugin. For such cases the plugin provides the `custom` goal (it allows to start some executable golang tool) and [adapted example of errCheck usage](http://blog.ralch.com/tutorial/golang-tools-inspection/) will look like
 ```xml
       <plugin>
         <groupId>com.igormaznitsa</groupId>
