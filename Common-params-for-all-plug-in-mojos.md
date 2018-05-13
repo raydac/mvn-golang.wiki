@@ -1,9 +1,9 @@
 ___The Parameters listed below are defined for all mojos (tasks) of the plug-in.___   
 
 # useMavenProxy
-Flag to use active proxy settings defined in `settings.xml` of maven. The Proxy will be used only to load SDK list and needed SDK. The Default value is `false`
+Flag to use active proxy settings defined in `settings.xml` of maven. The Proxy will be used only to load SDK list and needed SDK. __The Default value is `true` (since 2.2.0)__
 ```
-<useMavenProxy>true</useMavenProxy>
+<useMavenProxy>false</useMavenProxy>
 ```
 # proxy
 Allows to define proxy server parameters just in the pom.xml, they similar to proxy settings in settings.xml (but there are not `id` and `active` parameters). The Proxy server will be used for requests for SDK list and SDK downloading.
@@ -69,9 +69,9 @@ Vaue to be provided as $GOBIN environment value for Golang tool. By default it i
 <goBin>/home/folder/bin</goBin>
 ```
 # goVersion
-The Version of required Golang SDK.
+The Version of required Golang SDK. Since 2.2.0 it can be defined through property `mvn.golang.go.version`.
 ```
-<goVersion>1.7</goVersion>
+<goVersion>1.10.2</goVersion>
 ```
 # goRoot
 The Value allows to define already installed Golang SDK root and in the case the plug-in will not be loading SDK from the SDK site. By default it is undefined.
